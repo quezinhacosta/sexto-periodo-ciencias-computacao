@@ -1,1 +1,1 @@
-# sexto-periodo-ciencias-computacao
+codigos feitos no segundo periodo
